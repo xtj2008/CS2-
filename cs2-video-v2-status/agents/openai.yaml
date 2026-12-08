@@ -1,0 +1,4 @@
+interface:
+  display_name: "CS2 视频生成系统 V2.0 开发状态"
+  short_description: "核查离线录制、导演剪辑、技术质检及交付状态，并据此续接项目。"
+  default_prompt: "使用 $cs2-video-v2-status 只读核查当前 CS2 项目和成片状态，列出已验证结果及待验项目。"
