@@ -1,0 +1,4 @@
+interface:
+  display_name: "CS2 集锦制作"
+  short_description: "从离线 CS2 Demo 到可验收的击杀集锦与预览"
+  default_prompt: "使用 $cs2-fragmovie-production，把我提供的 CS2 Demo 剪成击杀集锦和预览。"
